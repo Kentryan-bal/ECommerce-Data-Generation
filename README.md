@@ -1,6 +1,6 @@
 # E-Commerce Promotion Intelligence & Synthetic Structural Modeling
 
-An end-to-end synthetic data pipeline for generating and rigorously cleaning high-fidelity e-commerce customer, campaign, and purchase data to analyze promotional effectiveness, redemption bias, and revenue cannibalization in the Philippine market.
+A synthetic data engine for generating and cleaning high-fidelity Philippine e-commerce datasets to model promotion bias and revenue cannibalization.
 
 ---
 
